@@ -1,0 +1,29 @@
+{
+  "name": "nodejsai",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/Lalit30794/NodeJSAI#readme",
+  "bugs": {
+    "url": "https://github.com/Lalit30794/NodeJSAI/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Lalit30794/NodeJSAI.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon app.js",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "@langchain/openai": "^0.6.13",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10"
+  }
+}
